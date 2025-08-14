@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Yudhveer Sharma | Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+</head>
+<body>
+  <div id="particles-js"></div>
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <header>
+      <h1>Harshit Pandey</h1>
+      <p>B.Tech CSE | Specialization in Blockchain Technology</p>
+    </header>
+
+    <section id="about">
+      <h2><i class="fas fa-user"></i> About Me</h2>
+      <p>I am currently pursuing a B.Tech in Computer Science and Engineering with a specialization in Blockchain Technology.
+      I’m passionate about emerging technologies, smart contracts, decentralized applications, and solving real-world problems through code.</p>
+    </section>
+
+    <section id="skills">
+      <h2><i class="fas fa-code"></i> Skills</h2>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>C++</li>
+        <li>React</li>
+        <li>GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2><i class="fas fa-folder-open"></i> Projects</h2>
+      <div class="project">
+        <h3>Personal Portfolio</h3>
+        <p>Responsive personal website using HTML, CSS, and JavaScript.</p>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2><i class="fas fa-briefcase"></i> Experience & Roles</h2>
+      <blockquote>
+        "Harshit is a dedicated developer who always delivers on time."
+        <footer>- Mentor, CGCJ</footer>
+      </blockquote>
+      <blockquote>
+        "His UI skills are impressive and improving fast."
+        <footer>- Peer Developer</footer>
+      </blockquote>
+    </section>
+
+    <section id="contact">
+      <h2><i class="fas fa-envelope"></i> Contact</h2>
+      <p>Email: <a href="mailto:hp2004506@gmail.com">hp2004506@gmail.com</a></p>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Harshit Pandey</p>
+    </footer>
+  </div>
+
+  <script src="particles.min.js"></script>
+  <script>
+    particlesJS('particles-js', {
+      particles: {
+        number: { value: 60, density: { enable: true, value_area: 800 } },
+        color: { value: '#ffcc00' },
+        shape: { type: 'circle' },
+        opacity: { value: 0.5 },
+        size: { value: 3 },
+        line_linked: {
+          enable: true,
+          distance: 150,
+          color: '#ffcc00',
+          opacity: 0.4,
+          width: 1
+        },
+        move: {
+          enable: true,
+          speed: 2,
+          direction: 'none',
+          out_mode: 'out'
+        }
+      },
+      interactivity: {
+        detect_on: 'canvas',
+        events: {
+          onhover: { enable: true, mode: 'repulse' },
+          onclick: { enable: true, mode: 'push' }
+        },
+        modes: {
+          repulse: { distance: 100 },
+          push: { particles_nb: 4 }
+        }
+      },
+      retina_detect: true
+    });
+  </script>
+</body>
+</html>
